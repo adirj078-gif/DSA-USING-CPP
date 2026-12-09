@@ -13,7 +13,7 @@ int main() {
         if (arr[i] > largest) {
             secondLargest = largest;
             largest = arr[i];
-            bool foundsecond = true;
+            foundsecond = true;
         }
         else if (arr[i] < largest &&
          (!foundsecond || arr[i] > secondLargest)) {
